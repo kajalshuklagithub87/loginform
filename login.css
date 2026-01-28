@@ -1,0 +1,52 @@
+* {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+      }
+      .magic {
+        text-align: center;
+        margin: 0px auto;
+        padding-top: 20px;
+      }
+      .log {
+        background-color: antiquewhite;
+        box-sizing: border-box;
+        border-radius: 8px;
+        width: 400px;
+        height: 300px;
+        text-align: center;
+        margin: 0px auto;
+      }
+      h1 {
+        color: blue;
+      }
+      .log p {
+        text-align: center;
+        padding-top: 27px;
+        padding-bottom: 22px;
+      }
+      .log input {
+        width: 90%;
+        height: 44px;
+        border-radius: 9px;
+        border: none;
+        padding-left: 25px;
+        margin-top: 15px;
+
+      }
+
+      button {
+        background-color: blue;
+        color: white;
+        border: none;
+        font-weight: bolder;
+        height: 44px;
+        width: 90%;
+        border-radius: 5px;
+        margin-top: 15px;
+
+      }
+      .bluecolour {
+        color: blue;
+        text-align: center;
+      }
